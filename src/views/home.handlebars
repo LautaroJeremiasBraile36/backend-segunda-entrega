@@ -1,0 +1,15 @@
+<div class="dashboard">
+  <h1>Home</h1>
+  <h2>Lista de productos</h2>
+
+{{#if products.length}}
+ <div class="products-list">
+    {{#each products}}
+    {{> productCard this }}
+    {{/each}}
+  </div>
+{{else}}
+<h2>No hay productos disponibles 😢...</h2>
+{{/if}}
+ 
+</div>

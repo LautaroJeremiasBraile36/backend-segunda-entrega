@@ -1,0 +1,109 @@
+[
+  {
+    "id": "3",
+    "title": "Mouse Logitech G203",
+    "description": "Mouse gamer Logitech G203 con sensor de alta precisión y retroiluminación RGB.",
+    "code": "LOG-G203-003",
+    "price": 25000,
+    "status": true,
+    "stock": 26,
+    "category": "perifericos",
+    "thumbnails": []
+  },
+  {
+    "id": "4",
+    "title": "Teclado Redragon Kumara K552",
+    "description": "Teclado mecánico Redragon Kumara K552 con switches red y retroiluminación LED.",
+    "code": "RED-K552-004",
+    "price": 48000,
+    "status": true,
+    "stock": 10,
+    "category": "perifericos",
+    "thumbnails": []
+  },
+  {
+    "id": "5b95db33-1be5-449c-adb7-c6de06cfca80",
+    "title": "producto 1",
+    "description": "buen producto",
+    "price": 123,
+    "code": "djklsa21312",
+    "stock": 2,
+    "thumbnail": ""
+  },
+  {
+    "id": "9d37f4ca-f68a-407f-b1b6-592daca25c5a",
+    "title": "Product 1",
+    "description": "Description1",
+    "price": 1232,
+    "code": "kdslae123",
+    "stock": 23,
+    "thumbnail": ""
+  },
+  {
+    "id": "cc1255a6-51bf-4de6-ac87-32d71be7c7c3",
+    "title": "sadsad",
+    "description": "asadasd",
+    "price": 213213,
+    "code": "sdad12321",
+    "stock": 21332131,
+    "thumbnail": ""
+  },
+  {
+    "id": "674789d2-b1c6-4744-a363-8d94ca0566c5",
+    "title": "asdasd",
+    "description": "asdasd",
+    "price": 123213,
+    "code": "dasdq312312",
+    "stock": 12213123,
+    "thumbnail": "/img/1771458946538-estructura-proyecto-turnos-backend.png"
+  },
+  {
+    "id": "834fdc9d-7857-49e3-8223-76ca34ad356f",
+    "title": "Form con handlebars",
+    "description": "sadsad",
+    "category": "muchas",
+    "price": 123123,
+    "code": "sadas123",
+    "stock": 22,
+    "thumbnail": "/img/1771889814709-estructura-proyecto-turnos-backend.png"
+  },
+  {
+    "id": "e967ba23-d3c0-439f-b582-b29fbb2385b3",
+    "title": "Ipa",
+    "description": "una perra",
+    "category": "mascotas",
+    "price": 12200,
+    "code": "sasd1233",
+    "stock": 2,
+    "thumbnail": "/img/1772061551475-anotalos5.png"
+  },
+  {
+    "id": "9d218e1f-9fee-47fa-a0e3-321cc08df7ee",
+    "title": "producto 8",
+    "description": "una perra llamada arú",
+    "price": 40000,
+    "code": "cdmd",
+    "stock": 2,
+    "thumbnail": "/img/1772064080074-anotalos.png"
+  },
+  {
+    "id": "912d451e-2d07-408d-ad78-3890ac245437",
+    "title": "Producto 10",
+    "description": "Nuevo producto 10",
+    "category": "Prroductos",
+    "price": 144000,
+    "code": "ahsg1234",
+    "stock": 3,
+    "thumbnail": "/img/1772068701213-anotalos1.png"
+  },
+  {
+    "id": "65067eff-f713-4e3d-9122-bc2d7f7dbffa",
+    "title": "Termo",
+    "description": "Termo para mate",
+    "category": "Domestico",
+    "price": 200000,
+    "code": "123qwe",
+    "stock": 20,
+    "thumbnail": "/img/1773184993136-anotalos3.png"
+  }
+]
